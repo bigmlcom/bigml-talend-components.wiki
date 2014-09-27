@@ -6,7 +6,7 @@ Once we have installed the Talend Open Studio, it’s time to install the BigML 
 
 <p>
 <div style="text-align:center">
-<img alt="New project" src="https://github.com/bigmlcom/bigml-talend-components/docs/wiki/install_bigml_components/0_createproject.png" />
+<img alt="New project" src="https://github.com/bigmlcom/bigml-talend-components/tree/master/docs/wiki/install_bigml_components/0_createproject.png" />
 </div>
 </p>
 
