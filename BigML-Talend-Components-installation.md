@@ -5,7 +5,7 @@ Once we have installed the Talend Open Studio, it’s time to install the BigML 
 3. Return to the Talend Open Studio window and create a new project named **BigML Test Job** for testing purposes by filling the input field _**Create a New Project**_ and clicking on the _**Create**_ button.
 
 <div style="text-align:center">
-![New project](docs/wiki/install_bigml_components/0_createproject.png)
+<img alt="New project" src="https://github.com/bigmlcom/bigml-talend-components/docs/wiki/install_bigml_components/0_createproject.png" />
 </div>
 
 4. A dialog window, named _**New Project**_, will open, asking you to confirm the properties of the new project. You can then fill the description field and click the _**Finish**_ button.
