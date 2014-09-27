@@ -6,6 +6,6 @@ Talend Open Studio provides an extensible, highly-performant, open source set of
 
 **Wiki Pages**
 
-Talend Open Studio Installation
+[Talend Open Studio Installation](Talend Open Studio Installation)
 BigML Talend Components installation
 Tutorials 
