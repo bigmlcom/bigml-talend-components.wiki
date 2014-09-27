@@ -4,35 +4,35 @@ Once we have installed the Talend Open Studio, it’s time to install the BigML 
 2. Download from this [link](https://github.com/bigmlcom/bigml-talend-components) the ZIP file where BigML components are packaged. Unzip it in the folder you just created. When you have unpacked it, inside you will see a subfolder with the name of each Talend component (e.g.,  _**tBigMLPredict**_). 
 3. Return to the Talend Open Studio window and create a new project named **BigML Test Job** for testing purposes by filling the input field _**Create a New Project**_ and clicking on the _**Create**_ button.
 
-IMAGE 1
+![New project](docs/wiki/install_bigml_components/0_createproject.png)
 
 4. A dialog window, named _**New Project**_, will open, asking you to confirm the properties of the new project. You can then fill the description field and click the _**Finish**_ button.
 
-IMAGE 2
+![New project details](docs/wiki/install_bigml_components/1_createproject_details.png)
 
 5. Now, the new project appears in the list of available projects. Select the _**BigML_Test_Job**_ project and click on the _**Open**_ button.
 
-IMAGE 3
+![Open project](docs/wiki/install_bigml_components/2_openproject.png)
 
 6. A screen requesting some personal data in order to create a TalendForge account will open; you can skip this step by clicking on the _**Skip**_ button.
 
-IMAGE 4
+![TalendForge account](docs/wiki/install_bigml_components/3_talendforge.png)
 
 7. The welcome page will show up and you can now click the _**Start now!**_ button.
 
-IMAGE 5
+![Wellcome page](docs/wiki/install_bigml_components/4_welcomepage.png)
 
 8. The standard perspective will show up:
 
-IMAGE 6
+![Standard perspective](docs/wiki/install_bigml_components/5_standardperspective.png)
 
 9. Open Talend Open Studio preferences from menu _**Windows**_ -> _**Preferences**_. You’ll see two sections: _Talend_ and _Talend Component Design_.
 
-IMAGE 7
+![Window Preferences](docs/wiki/install_bigml_components/6_windowpreferences.png)
 
 10. In the _**Talend**_ tab, locate the _**User component folder**_ field and fill it with the path of the folder you made at the first step. This is the directory that Talend will use at startup to search for custom components to add to the _**Palette**_.
 
-IMAGE 8
+![Components folder](docs/wiki/install_bigml_components/7_componentsfolder.png)
 
 11. Push _**Ok**_ to apply these new preferences and all the components you put on the folder at Step 1 will be automatically compiled and deployed to the _**Palette**_. If not, you will need to restart Talend. 
 
