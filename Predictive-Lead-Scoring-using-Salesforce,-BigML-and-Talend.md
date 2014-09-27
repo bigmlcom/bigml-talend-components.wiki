@@ -7,8 +7,8 @@ This approach of integrating "Machine Learning" operations into your projects us
 Tutorial steps:
 
 1. [Create your developer account in Salesforce](Create your developer account in Salesforce)
-2. [Define the custom fields of your Leads](Define the custom fields of your Leads)
-3. [Setup the custom fields in Salesforce](Setup the custom fields in Salesforce)
+2. [Decide the custom fields of your Leads](Decide the custom fields of your Leads)
+3. [How to set up the custom fields for Leads in Salesforce.com](How to set up the custom fields for Leads in Salesforce.com)
 4. [Create your account in BigML](Create your account in BigML)
 5. [Create the predictive models in BigML](Create the predictive models in BigML)
 6. [Talend Open Studio Installation](Talend Open Studio Installation)
