@@ -30,3 +30,11 @@ IMAGE 6
 
 IMAGE 7
 
+10. In the _**Talend**_ tab, locate the _**User component folder**_ field and fill it with the path of the folder you made at the first step. This is the directory that Talend will use at startup to search for custom components to add to the _**Palette**_.
+
+IMAGE 8
+
+11. Push _**Ok**_ to apply these new preferences and all the components you put on the folder at Step 1 will be automatically compiled and deployed to the _**Palette**_. If not, you will need to restart Talend. 
+
+You now have everything installed and configured and are ready to implement your integration jobs!
+
