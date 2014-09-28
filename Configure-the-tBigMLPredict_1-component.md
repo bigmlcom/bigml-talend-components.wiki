@@ -4,7 +4,7 @@ The following screen shows all the values we need to set for the _**tBigMLPredic
 
 Basically you need to do the following:
 
-* Key your BigML credentials, your User and _**API Key**_.
+* Key your BigML credentials, your _**User**_ and _**API Key**_.
 * Clean the _**Identifier for the Model**_ field.
 * Key the _**Identifier of the Ensemble**_ of the Ensemble you generated previously in this tutorial ([with BigML](Create the predictive models in BigML)) 
 * Check the _**Developer mode?**_ field.
