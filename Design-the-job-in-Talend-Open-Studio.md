@@ -17,7 +17,7 @@ These metadata objects will allow you to graphically define the conversion betwe
 
 ## Define the job design
 
-The metadata schemas are now ready. You can start modeling the integration job that will load the Leads from Salesforce, which will then send the Leads information to BigML to make predictions, and finally will update the Leads objects into Salesforce along with the predicted values. In this case you will see if the Lead will buy your products or not (Is_Potential_Buyer) and the associated probability.
+The metadata schemas are now ready. You can start modeling the integration job that will load the Leads from _Salesforce.com_, which will then send the Leads information to _BigML.com_ to make predictions, and finally will update the Leads objects into _Salesforce.com_ along with the predicted values. In this case you will see if the Lead will buy your products or not (_**Is_Potential_Buyer**_) and the associated probability.
 
 1. [Create the job design](Create the job design)
 2. [Dropping the required components into the canvas](Dropping the required components into the canvas)
