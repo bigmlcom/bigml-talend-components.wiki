@@ -1,6 +1,6 @@
 Tutorials available:
 
-1. Predictive Lead Scoring using Salesforce, BigML and Talend
+1. **Predictive Lead Scoring using Salesforce, BigML and Talend**
 
     In this tutorial we want to show you how easy the Predictive Lead Scoring problem can be solved using _**BigML**_’s cloud service as a Machine Learning solution in combination with _**Salesforce.com**_ and _**Talend Open Studio**_—three great tools working together to solve a critical, real world business problem!
 
