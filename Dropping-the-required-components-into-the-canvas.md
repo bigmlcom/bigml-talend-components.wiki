@@ -16,7 +16,7 @@ Your new job is ready to be designed, and the first thing to do is drag and drop
 
     ![Dropping the tBigMLPredict_1 component](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/3_dropping_components/3_tBigMLPredict_1.png)
 
-5. The next component to drop in the canvas at left side of the tBigMLPredict_1 component will be another tMap component. This component will transform the data again, propagating the information from the BigML Predictive Model objects to the Salesforce Lead objects.
+5. The next component to drop in the canvas at left side of the _**tBigMLPredict_1**_ component will be another _**tMap**_ component. This component will transform the data again, propagating the information from the _BigML Predictive Model_ objects to the _Salesforce Lead_ objects.
 
     ![Dropping the tMap_2 component](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/3_dropping_components/4_tmap_2.png)
 
