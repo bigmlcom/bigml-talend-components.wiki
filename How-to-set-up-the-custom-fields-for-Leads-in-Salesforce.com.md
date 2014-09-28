@@ -121,13 +121,13 @@ The following table shows the rules (left side of the table) that we will use to
     <td>True</td>
     <td>0.40 &lt; Confidence &lt; 0.70<br></td>
     <td>4</td>
-    <td><img alt="Buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_medium.png"/></td>
+    <td><img alt="Buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6b_rulestable_green_medium.png"/></td>
   </tr>
   <tr>
     <td>True</td>
     <td>Confidence &lt; 0.40<br></td>
     <td>3</td>
-    <td><img alt="Buy with low probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_low.png"/></td>
+    <td><img alt="Buy with low probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6c_rulestable_green_low.png"/></td>
   </tr>
   <tr>
     <td>False</td>
@@ -139,13 +139,13 @@ The following table shows the rules (left side of the table) that we will use to
     <td>False</td>
     <td>0.40 &lt; Confidence &lt; 0.70<br></td>
     <td>1</td>
-    <td><img alt="Doesn't buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_medium.png"/></td>
+    <td><img alt="Doesn't buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6e_rulestable_red_medium.png"/></td>
   </tr>
   <tr>
     <td>False</td>
     <td>Confidence &gt; 0.70<br></td>
     <td>0</td>
-    <td><img alt="Doesn't buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_high.png"/></td>
+    <td><img alt="Doesn't buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6f_rulestable_red_high.png"/></td>
   </tr>
 </table>
 
