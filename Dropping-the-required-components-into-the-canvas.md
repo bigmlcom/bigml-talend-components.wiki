@@ -8,7 +8,7 @@ Your new job is ready to be designed, and the first thing to do is drag and drop
 
     ![Select the tSalesforceInput component](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/3_dropping_components/1_leadobject_as_inputtype.png)
 
-3. From the _**Palette**_ window (left side of the screen), you need to find the _**tMap**_ component (use the input field _**Find component…**_ that appears on top of the _**Palette**_ window) and drag and drop it at the left side of the _**Lead**_ component. This component will allow you to transform _**Salesforce.com Lead**_ objects into _**BigML Prediction Model**_ objects.
+3. From the _**Palette**_ window (left side of the screen), you need to find the _**tMap**_ component (use the input field _**Find component…**_ that appears on top of the _**Palette**_ window) and drag and drop it at the left side of the _**Lead**_ component. This component will allow you to transform _Salesforce.com Lead_ objects into _BigML Prediction Model_ objects.
 
     ![Dropping the tMap_1 component](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/3_dropping_components/2_tmap_1.png)
 
