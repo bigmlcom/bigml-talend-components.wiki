@@ -1,5 +1,3 @@
-The metadata schemas are now ready. You can start modeling the integration job that will load the Leads from _Salesforce.com_, which will then send the Leads information to BigML to make predictions, and finally will update the Leads objects into _Salesforce.com_ along with the predicted values. In this case you will see if the Lead will buy your products or not (_**Is_Potential_Buyer**_) and the associated probability.
-
 This will be the final aspect of the job:
 
 ![The final aspect of the job](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/0_jobdesign.png)
