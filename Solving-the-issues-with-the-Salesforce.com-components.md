@@ -1,3 +1,6 @@
+
+![All components wired](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/5_wiring_components/3_allwired_crop.png)
+
 As you can see in the previous picture, the _**Lead**_ components have a little red icon at the right-top corner of the component. This is because they are not still well configured. 
 
 You can configure a component by selecting it in the canvas and then selecting the _**Component**_ tab at the bottom of the screen. 
