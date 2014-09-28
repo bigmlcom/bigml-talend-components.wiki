@@ -1,0 +1,3 @@
+1. Next, create a new Salesforce.com connection. At the _**Repository**_ window, right-click on the _**Salesforce**_ item inside _**Metadata**_, and click on the option _**Create Salesforce Connection**_. 
+
+![Create Salesforce Connection](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/0_salesforce_metadata/0_sourcespage.png)
