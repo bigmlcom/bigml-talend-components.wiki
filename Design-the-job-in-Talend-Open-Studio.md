@@ -4,7 +4,7 @@ This will be the final aspect of the job:
 
 ![Job design final aspect](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/0_jobdesign.png)
 
-The following are the steps we need to do to build your job:
+The following are the steps we need to do to build your job.
 
 ## Define all metadata objects
 
