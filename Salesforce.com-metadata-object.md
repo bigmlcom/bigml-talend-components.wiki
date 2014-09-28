@@ -46,7 +46,7 @@ The Salesforce.com connection has been created and configured. Now we are going 
 
     ![Selecting only the required fields in the Schema of the Lead](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/0_salesforce_metadata/8a_create_leads_metadata_selectedfields_crop.png)
 
-    > The selected fields are: _**Id**_ (to update the Lead object in _Salesforce.com_), _**Age__c**_, _**Civil_State__c**_, _**Gender__c**_, _**Studies__c**_, _**Occupation__c**_, _**Incomes__c**_, _**Events_Attended__c**_, _**Is_Potential_Buyer__c**_, _**Prediction_confidence__c**_.
+    The selected fields are: _**Id**_ (to update the Lead object in _Salesforce.com_), _**Age__c**_, _**Civil_State__c**_, _**Gender__c**_, _**Studies__c**_, _**Occupation__c**_, _**Incomes__c**_, _**Events_Attended__c**_, _**Is_Potential_Buyer__c**_, _**Prediction_confidence__c**_.
 
 6. Change the _**Nullable**_ property of the _**Is_Potential_Buyer__c**_ field from _**false**_ to _**true**_.
 
