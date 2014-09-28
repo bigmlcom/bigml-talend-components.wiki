@@ -12,7 +12,7 @@ The other unnecessary fields in the right side of the mapping _**must be removed
 
 You also need to transform the _**Prediction_confidence**_ from a decimal number to a percent, multiplying it by 100. This is the value expected by _Salesforce.com_. 
 
-To do that, you simply need to edit the _**Expression**_ column of the field and key the expression _row2.Prediction_confidence * 100_, as follows:
+To do that, you simply need to edit the _**Expression**_ column of the field and key the expression _**row2.Prediction_confidence * 100**_, as follows:
 
 ![tMap_2 percentage expression for Prediction_confidence field](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/9_tMap_2_config/3_tMap2_config.png)
 
