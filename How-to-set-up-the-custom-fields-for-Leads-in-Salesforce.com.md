@@ -115,37 +115,37 @@ The following table shows the rules (left side of the table) that we will use to
     <td>True</td>
     <td>Confidence &gt; 0.70<br></td>
     <td>5</td>
-    <td>![Buy with high probability indicator](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_high.png)</td>
+    <td><img alt="Buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_high.png"/></td>
   </tr>
   <tr>
     <td>True</td>
     <td>0.40 &lt; Confidence &lt; 0.70<br></td>
     <td>4</td>
-    <td>![Buy with medium probability indicator](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_medium.png)</td>
+    <td><img alt="Buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_medium.png"/></td>
   </tr>
   <tr>
     <td>True</td>
     <td>Confidence &lt; 0.40<br></td>
     <td>3</td>
-    <td>![Buy with low probability indicator](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_low.png)</td>
+    <td><img alt="Buy with low probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_low.png"/></td>
   </tr>
   <tr>
     <td>False</td>
     <td>Confidence &lt; 0.40<br></td>
     <td>2</td>
-    <td>![Doesn't buy with low probability indicator](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_low.png)</td>
+    <td><img alt="Doesn't buy with low probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_low.png"/></td>
   </tr>
   <tr>
     <td>False</td>
     <td>0.40 &lt; Confidence &lt; 0.70<br></td>
     <td>1</td>
-    <td>![Doesn't buy with medium probability indicator](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_medium.png)</td>
+    <td><img alt="Doesn't buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_medium.png"/></td>
   </tr>
   <tr>
     <td>False</td>
     <td>Confidence &gt; 0.70<br></td>
     <td>0</td>
-    <td>![Doesn't buy with high probability indicator](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_high.png)</td>
+    <td><img alt="Doesn't buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_high.png"/></td>
   </tr>
 </table>
 
@@ -166,7 +166,7 @@ The name of the fields in the formulas and the API will be something like _**Age
 
 Before starting the creation of the _**Priority Indicator**_ field, you will need to upload the indicator images in the _**Documents**_ tab of the _Salesforce.com_ service. The _**Documents**_ tab is not visible by default, but can be found by clicking the plus (+) button at the end of the names of the main tabs (left side). 
 
-You can download the indicator images used in this tutorial from this ![Buy with low probability indicator][link](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/lead_indicator_images.zip).
+You can download the indicator images used in this tutorial from this [link](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/lead_indicator_images.zip).
 
 ![Open Documents section](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/7a_showdocumentssection.png)
 
