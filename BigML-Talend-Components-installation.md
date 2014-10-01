@@ -1,7 +1,7 @@
 Once we have installed the Talend Open Studio, it’s time to install the BigML components into Talend.
 
 1. As the first step, you need to create a folder into your local filesystem to store the BigML custom components. I generally create a folder named _**talend_components**_ inside my Home directory, but the choice is up to you.
-2. Download from this [link](https://github.com/bigmlcom/bigml-talend-components) the ZIP file where BigML components are packaged. Unzip it in the folder you just created. When you have unpacked it, inside you will see a subfolder with the name of each Talend component (e.g.,  _**tBigMLPredict**_). 
+2. Download from this [link](https://github.com/bigmlcom/bigml-talend-components/dist) the ZIP file where BigML components are packaged. Unzip it in the folder you just created. When you have unpacked it, inside you will see a subfolder with the name of each Talend component (e.g.,  _**tBigMLPredict**_). 
 3. Return to the Talend Open Studio window and create a new project named **BigML Test Job** for testing purposes by filling the input field _**Create a New Project**_ and clicking on the _**Create**_ button.
 
     ![New project screen](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/install_bigml_components/0_createproject.png)
