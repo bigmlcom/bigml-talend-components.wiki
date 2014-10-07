@@ -137,13 +137,13 @@ The following table shows the rules (left side of the table) that we will use to
   </tr>
   <tr>
     <td>False</td>
-    <td>0.40 &lt; Confidence &lt; 0.70<br></td>
+    <td>0.40 &lt; Confidence &lt; 0.50<br></td>
     <td>4</td>
     <td><img alt="Doesn't buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6e_rulestable_red_medium.png"/></td>
   </tr>
   <tr>
     <td>False</td>
-    <td>Confidence &gt; 0.70<br></td>
+    <td>Confidence &gt; 0.50<br></td>
     <td>5</td>
     <td><img alt="Doesn't buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6f_rulestable_red_high.png"/></td>
   </tr>
