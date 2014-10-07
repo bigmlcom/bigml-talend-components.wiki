@@ -58,7 +58,7 @@ These were all the custom fields identified by us that need to be added to our L
     <td></td>
   </tr>
   <tr>
-    <td>Is Potential Buyer</td>
+    <td>Is Potential Customer</td>
     <td>This is the field we will use to hold the BigML prediction value</td>
     <td>Boolean</td>
     <td></td>
@@ -73,13 +73,13 @@ These were all the custom fields identified by us that need to be added to our L
     <td>Priority</td>
     <td>This field will be the numerical representation of how good a lead is</td>
     <td>Integer</td>
-    <td>A value of 5 will represents the high priority Leads. Conversely, a value of 0 will flag the low priority Leads.</td>
+    <td>A value of 0 will represents the high priority Leads. Conversely, a value of 5 will flag the low priority Leads.</td>
   </tr>
   <tr>
     <td>Priority Indicator</td>
     <td>This field will graphically indicate how good a lead is a visual indicator</td>
     <td>Image</td>
-    <td>- Green bar for potential buyers.<br>- Red bar for non potential buyers.<br><br>The bar longitude will depends on the value of the confidence of the prediction.</td>
+    <td>- Green bar for potential customers.<br>- Red bar for non potential customers.<br><br>The bar longitude will depends on the value of the confidence of the prediction.</td>
   </tr>
 </table>
 
@@ -87,7 +87,7 @@ We can distinguish three types of fields in this table:
 
 * **Input fields** (_Age, Civil State, Gender, Studies, Occupation, Incomes, Events Attended_): these fields will hold the information we have about each Lead. These are also the fields we will use as inputs for our prediction requests.
 * **Fact field** (_Has Bought_): this is the _**Has Bought**_ field, which is the field that our team will use to inform if a Lead became a new customer or not (a fact). This field will be used to train and evaluate our predictions model in BigML.
-* **Output fields** (_Is Potential Buyer, Prediction confidence, Priority, Priority Indicator_): the Is Potential Buyer field is the target field of our predictions requests.  This is the value we want to predict to help us score the new leads we are entering in Salesforce.com, thereby allowing us to organize our lead qualifications. The Prediction Confidence field, as its name suggests, is informing us how reliable the predicted value is. The other output fields are operations that we are going to make over the predicted values to allow a more user-friendly representation of the results. 
+* **Output fields** (_Is Potential Customer, Prediction confidence, Priority, Priority Indicator_): the Is Potential Customer field is the target field of our predictions requests.  This is the value we want to predict to help us score the new leads we are entering in Salesforce.com, thereby allowing us to organize our lead qualifications. The Prediction Confidence field, as its name suggests, is informing us how reliable the predicted value is. The other output fields are operations that we are going to make over the predicted values to allow a more user-friendly representation of the results. 
 
 In this example we are using discrete fields for almost all the fields of our Leads.  The reason for this is that we wanted to simplify the data model as much as possible in order to make it easier to create the predictive model in BigML.
 
