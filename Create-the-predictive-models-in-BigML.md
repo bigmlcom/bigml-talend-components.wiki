@@ -51,6 +51,3 @@ Hold the _**Ensemble Id**_ in a safe place as you are going to need it later as 
 My _**Ensemble Id**_ is: _**54134f1cc4063748fd002cb9**_ (as shown below)
 
 _**But be careful, your Ensemble ID will be different than mine!**_
-
-![Ensemble code 2](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/11_modelcode.png)
-
