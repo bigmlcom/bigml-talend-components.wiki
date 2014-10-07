@@ -119,7 +119,7 @@ The following table shows the rules (left side of the table) that we will use to
   </tr>
   <tr>
     <td>True</td>
-    <td>0.40 &lt; Confidence &lt; 0.70<br></td>
+    <td>0.40 &lt; Confidence &lt; 0.60<br></td>
     <td>1</td>
     <td><img alt="Buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6b_rulestable_green_medium.png"/></td>
   </tr>
