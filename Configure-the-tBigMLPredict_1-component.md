@@ -9,7 +9,7 @@ Basically you need to do the following:
 * Key the _**Identifier of the Ensemble**_ of the Ensemble you generated previously in this tutorial ([with BigML](Create the predictive models in BigML)) 
 * Check the _**Developer mode?**_ field.
 * Check the _**Server predictions (remote)**_ field.
-* Select the column _**Is_Potential_Buyer**_ in the _**Column where the prediction will be saved**_ field.
+* Select the column _**Is_Potential_Customer**_ in the _**Column where the prediction will be saved**_ field.
 * And finally, select the column _**Prediction_confidence**_ in the _**Column where the confidence of the prediction will be saved**_ field.
 
 Now it’s time to configure the mapping components.
