@@ -158,7 +158,7 @@ For the _**Priority**_ field we need to take the following steps:
 3. Enter the text “_**Priority**_” inside the _**Field Label**_ form input; leave the _**Field Name**_ as default;
 4. Select _**Number**_ as the output type of this formula. Set 0 _**Decimal Places**_, and click on the _**Next**_ button;
 5. Now you will be in the _**Enter formula**_ step. Make sure the _**Advanced Formula**_ tab is selected and then paste the following formula in the textarea field;
-    >IF(Is_Potential_Customer__c,IF(Prediction_confidence__c>=0.70,5,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.70),4,3)),IF(Prediction_confidence__c<=0.40,2,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.70),1,0)))
+    >IF(Is_Potential_Customer__c,IF(Prediction_confidence__c>=0.60,5,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.60),4,3)),IF(Prediction_confidence__c<=0.40,2,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.70),1,0)))
 
 6. Finally, you will need to select the option _**Treat blank fields as blanks**_, in order to be sure that those leads without predictions are not going to be prioritized.
 
