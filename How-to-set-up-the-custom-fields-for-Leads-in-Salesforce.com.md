@@ -113,7 +113,7 @@ The following table shows the rules (left side of the table) that we will use to
   </tr>
   <tr>
     <td>True</td>
-    <td>Confidence &gt; 0.70<br></td>
+    <td>Confidence &gt; 0.60<br></td>
     <td>0</td>
     <td><img alt="Buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_high.png"/></td>
   </tr>
