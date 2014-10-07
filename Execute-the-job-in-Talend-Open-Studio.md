@@ -4,7 +4,7 @@ To execute the job, you need to open the _**leadScoring 1.0**_ job and its windo
 
 Now you can switch between _Salesforce.com_ and _Talend Open Studio_, doing changes in the Leads profile on the first and running the scoring job on the second to see how the prediction fields in _Salesforce.com_ are being updated automatically.
 
-For instance, if you key the following profile information in _Salesforce.com_ for three Leads:
+For instance, if you key the following profile information in _Salesforce.com_ for seven Leads:
 
 ![Lead profile view in Salesforce.com](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/5_run_job/1_leadsprofiles.png)
 
