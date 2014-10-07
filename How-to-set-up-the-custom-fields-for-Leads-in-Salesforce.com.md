@@ -80,9 +80,9 @@ This is the table with all the data you need to know in order to create the new 
     <td>Unchecked</td>
   </tr>
   <tr>
-    <td>Is Potential Buyer</td>
+    <td>Is Potential Customer</td>
     <td>Checkbox</td>
-    <td>Is_Potential_Buyer</td>
+    <td>Is_Potential_Customer</td>
     <td>Unchecked</td>
   </tr>
   <tr>
@@ -95,7 +95,7 @@ This is the table with all the data you need to know in order to create the new 
 
 As you can see, there are two more fields that are missing: the _**Priority**_ and _**Priority Indicator**_ fields. These have been left out of the table because they are fields of type formula, and they need some extra explanation for you to define them correctly.
 
-The _**Priority**_ field should hold a score between 0 and 5, based on the combinations from the values of the fields _**Is Potential Buyer**_ and _**Prediction Confidence**_. Greater values will be better, meaning the Lead has a higher priority of become our customer.
+The _**Priority**_ field should hold a score between 0 and 5, based on the combinations from the values of the fields _**Is Potential Customer**_ and _**Prediction Confidence**_. Lower values will be better, meaning the Lead has a higher priority of become our customer.
 
 The _**Priority Indicator**_ should be able to visually show our sales team the relative strength of a lead, in order to establish appropriate priorities.
 
@@ -108,43 +108,43 @@ The following table shows the rules (left side of the table) that we will use to
     <th rowspan="2">Priority Indicator<br></th>
   </tr>
   <tr>
-    <th>Is Potential Buyer<br></th>
+    <th>Is Potential Customer<br></th>
     <th>Prediction confidence<br></th>
   </tr>
   <tr>
     <td>True</td>
     <td>Confidence &gt; 0.70<br></td>
-    <td>5</td>
+    <td>0</td>
     <td><img alt="Buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6a_rulestable_green_high.png"/></td>
   </tr>
   <tr>
     <td>True</td>
     <td>0.40 &lt; Confidence &lt; 0.70<br></td>
-    <td>4</td>
+    <td>1</td>
     <td><img alt="Buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6b_rulestable_green_medium.png"/></td>
   </tr>
   <tr>
     <td>True</td>
     <td>Confidence &lt; 0.40<br></td>
-    <td>3</td>
+    <td>2</td>
     <td><img alt="Buy with low probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6c_rulestable_green_low.png"/></td>
   </tr>
   <tr>
     <td>False</td>
     <td>Confidence &lt; 0.40<br></td>
-    <td>2</td>
+    <td>3</td>
     <td><img alt="Doesn't buy with low probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6d_rulestable_red_low.png"/></td>
   </tr>
   <tr>
     <td>False</td>
     <td>0.40 &lt; Confidence &lt; 0.70<br></td>
-    <td>1</td>
+    <td>4</td>
     <td><img alt="Doesn't buy with medium probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6e_rulestable_red_medium.png"/></td>
   </tr>
   <tr>
     <td>False</td>
     <td>Confidence &gt; 0.70<br></td>
-    <td>0</td>
+    <td>5</td>
     <td><img alt="Doesn't buy with high probability indicator" src="https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/6f_rulestable_red_high.png"/></td>
   </tr>
 </table>
@@ -158,7 +158,7 @@ For the _**Priority**_ field we need to take the following steps:
 3. Enter the text “_**Priority**_” inside the _**Field Label**_ form input; leave the _**Field Name**_ as default;
 4. Select _**Number**_ as the output type of this formula. Set 0 _**Decimal Places**_, and click on the _**Next**_ button;
 5. Now you will be in the _**Enter formula**_ step. Make sure the _**Advanced Formula**_ tab is selected and then paste the following formula in the textarea field;
-    >IF(Is_Potential_Buyer__c,IF(Prediction_confidence__c>=0.70,5,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.70),4,3)),IF(Prediction_confidence__c<=0.40,2,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.70),1,0)))
+    >IF(Is_Potential_Customer__c,IF(Prediction_confidence__c>=0.70,5,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.70),4,3)),IF(Prediction_confidence__c<=0.40,2,IF(AND(Prediction_confidence__c>0.40,Prediction_confidence__c<0.70),1,0)))
 
 6. Finally, you will need to select the option _**Treat blank fields as blanks**_, in order to be sure that those leads without predictions are not going to be prioritized.
 
@@ -193,15 +193,15 @@ Now you can set up the _**Priority Indicator**_ field with the correct images ba
 3. Select “Formula” and click _**Next**_.
 4. Now you will seeing the _**Enter formula**_ step. Select the _**Advanced Formula**_ tab and paste the following code to change the image URL with those you created when you uploaded the indicator images:
 
-    >CASE( Priority__c, 5, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbVv&oid=00Do0000000a9cT&lastMod=1410406565000", "Highest"), 4, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbWj&oid=00Do0000000a9cT&lastMod=1410407860000", "High"), 3, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbWy&oid=00Do0000000a9cT&lastMod=1410407921000", "Medium"), 2, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbX3&oid=00Do0000000a9cT&lastMod=1410407982000", "Low"),  1, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbXN&oid=00Do0000000a9cT&lastMod=1410408014000", "Very Low"), IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbXS&oid=00Do0000000a9cT&lastMod=1410408046000", "Lowest"))
+    >CASE( Priority__c, 0, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbVv&oid=00Do0000000a9cT&lastMod=1410406565000", "Highest"), 1, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbWj&oid=00Do0000000a9cT&lastMod=1410407860000", "High"), 2, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbWy&oid=00Do0000000a9cT&lastMod=1410407921000", "Medium"), 3, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbX3&oid=00Do0000000a9cT&lastMod=1410407982000", "Low"),  4, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbXN&oid=00Do0000000a9cT&lastMod=1410408014000", "Very Low"), IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbXS&oid=00Do0000000a9cT&lastMod=1410408046000", "Lowest"))
 
 5. Finally, you need to select the option Treat blank fields as blanks, in order to be sure that those leads without predictions are not going to be prioritized.
 
 Now it’s time to go to the _**Leads**_ tab and configure a new view to help you visualize your leads in a more effective way. 
 
-To do so, you need to add the following columns in the new view: _**Is Potential Buyer**_, _**Prediction confidence**_, _**Priority**_, _**Priority Indicator**_.
+To do so, you need to add the following columns in the new view: _**Is Potential Customer**_, _**Prediction confidence**_, _**Priority**_, _**Priority Indicator**_.
 
 ![Leads priority custom view](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/9_theleads.png)
 
-You can test the formulas (priority value and indicator) changing the values of the _**Is Potential Buyer**_ and _**Prediction confidence**_ fields. Remember to refresh the screen in order to get the new calculated values, because the user interface does not automatically reflect the calculations.
+You can test the formulas (priority value and indicator) changing the values of the _**Is Potential Customer**_ and _**Prediction confidence**_ fields. Remember to refresh the screen in order to get the new calculated values, because the user interface does not automatically reflect the calculations.
 
