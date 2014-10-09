@@ -35,3 +35,5 @@ The next page will give information on the token generation process along with i
 ![Security Token notification](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/0_salesforce_account/7_generatedtokennotification.png)
 
 Et voilà! You are now ready to remotely connect to Salesforce.com.
+
+[Next -> Decide the custom fields of your Leads](Decide the custom fields of your Leads)
