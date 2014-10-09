@@ -10,7 +10,7 @@ The _**tMap**_ components are special. They don’t have a _**Main**_ output _**
 
 ![tMap - Output name dialog](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/5_wiring_components/2_tmap_outputname_crop.png)
 
-Now, you can wire all the components using the following process. 
+Now, you can wire all the components using the following process: 
 
 First you need to connect the first _**Lead**_ component with the _**tMap_1**_, then the _**tMap_1**_ with _**tBigMLPredict_1**_. In this last connection, the system will ask if you want to get the schema of the target component. You must click on the _**Yes**_ button.
 
