@@ -4,7 +4,7 @@ Once you’ve activated your BigML account you will see the Sources page in your
 
 Next we will start to build our predictive model for future sales  leads.
 
-> **What's a source?**. A source is the foundation that BigML uses to access your data. In some how is like a database connection, but it could be of any kind. For now, only flat files (typically .csv or .arff) are permitted through the web console. You can upload these files to BigML in a variety of ways, including directly from your desktop, or by pointing a URL pointing to your file in a S3 bucket in Amazon AWS or another cloud, or through integration with a Dropbox account.  
+> **What's a source?**. A source is the foundation that BigML uses to access your data. For now, only flat files (typically .csv or .arff) are permitted through the web console. You can upload these files to BigML in a variety of ways, including directly from your desktop, or by pointing a URL pointing to your file in a S3 bucket in Amazon AWS or another cloud, or through integration with a Dropbox account.  
 
 For this example, we have created a CSV file for you that contains all of the company lead history from Salesforce.com. You can download this sample CSV file from [this link](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/historicaldata.csv).
 
@@ -30,17 +30,17 @@ This action will generate your _**Dataset**_ automatically. A new screen showing
 
 ![Dataset details](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/7_dataset.png)
 
-The Target icon ![Target icon](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/8_targetfield_icon.png) is marking the field of your model that you want to predict. By default, the last field in the _**Dataset**_ is selected, and for this example is the correct choice; leave the default selection.
+The Target icon ![Target icon](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/8_targetfield_icon.png) is marking the field of your model that you want to predict. By default, BigML chooses the last field in the _**Dataset**_ as your Target, which for this example is the correct choice.  As such, you should leave the default selection.
 
 As our _**Dataset**_ doesn’t require any kind of transformation we can go ahead and generate the predictive model. 
 
 BigML has a very powerful feature, which is to create an _**Ensemble**_ which in essence generates multiple predictive models using different learning algorithms in order to allow a better predictive performance. Amazing right?
 
-You can do this using the _**1-Click Ensemble**_ option from the menu that opens when you move the mouse over the  ![Generate Ensemble icon](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/9a_generateensemble_icon.png) icon.
+You can quickly do this by using the _**1-Click Ensemble**_ option from the menu that opens when you move the mouse over the  ![Generate Ensemble icon](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/9a_generateensemble_icon.png) icon.
 
 ![1-Click Ensemble menu option](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/3_bigml_model/9b_generateensemble_option.png)
 
-> _**Introduction of the train and test datasets**_. Lets do a parenthesis in the tutorial to explain something related to the generation of the model. In this example we are using the entire original _**Dataset**_ as the training _**Dataset**_ for the model, but we can also use BigML to generate 2 datasets from the original. One dataset for train/generate the models (80% of the original dataset) and other for test the models later (20% of the original dataset). The test dataset could be used for evaluate the accuracy of the generated models. We can do this simply clicking in the _**1-Click Training | Test**_ option. Play with the user interface, you will find a lot of valuable things.
+> _**Testing your model’s accuracy**_. As an aside to this tutorial, I want to note that assessing your model’s performance is always important to do.  While in this tutorial we are using the entire original **Dataset** as the training **Dataset** for the model, we can also use BigML to generate 2 datasets from the original for the purpose of testing your model. We can create one dataset to train/generate the models (80% of the original dataset) and other to test the models later (20% of the original dataset). We can create the two datasets by simply clicking on the **1-Click Training | Test** option. After creating your model or ensemble with BigML, you can evaluate it through just another click.  In general you will find a lot of valuable things as you play around in BigML’s interface.
 
 When the _**Ensemble**_ has been created, a new screen will show up listing 10 predictive models that BigML has generated for you. If you didn’t change the data inside the original CSV file, your models will be the same as these: 
 
@@ -48,6 +48,6 @@ When the _**Ensemble**_ has been created, a new screen will show up listing 10 p
 
 Hold the _**Ensemble Id**_ in a safe place as you are going to need it later as a reference to the predictive model that you will use to make predictions.
 
-My _**Ensemble Id**_ is: _**5420ac9c99fca47ac4001149**_ (as shown below)
+My _**Ensemble Id**_ is: _**5420ac9c99fca47ac4001149**_ (as shown above)
 
 _**But be careful, your Ensemble ID will be different than mine!**_
