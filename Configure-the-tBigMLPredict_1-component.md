@@ -13,3 +13,5 @@ Basically you need to do the following:
 * And finally, select the column _**Prediction_confidence**_ in the _**Column where the confidence of the prediction will be saved**_ field.
 
 Now it’s time to configure the mapping components.
+
+[Next -> Configure the _**tMap_1**_ mapping component](Configure the tMap_1 mapping component)
