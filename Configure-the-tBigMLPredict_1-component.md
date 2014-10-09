@@ -4,10 +4,10 @@ The following screen shows all the values we need to set for the _**tBigMLPredic
 
 Basically you need to do the following:
 
-* Key your BigML credentials, your _**User**_ and _**API Key**_.
-* Clean the _**Identifier for the Model**_ field.
-* Key the _**Identifier of the Ensemble**_ of the Ensemble you generated previously in this tutorial ([with BigML](Create the predictive models in BigML)) 
-* Check the _**Developer mode?**_ field.
+* Key in your BigML credentials, your _**User**_ and _**API Key**_.
+* Clear the _**Identifier for the Model**_ field.
+* Key in the _**Identifier of the Ensemble**_ of the Ensemble you generated previously in this tutorial ([with BigML](Create the predictive models in BigML)) 
+* Check the _**Development mode?**_ field.
 * Check the _**Server predictions (remote)**_ field.
 * Select the column _**Is_Potential_Customer**_ in the _**Column where the prediction will be saved**_ field.
 * And finally, select the column _**Prediction_confidence**_ in the _**Column where the confidence of the prediction will be saved**_ field.
