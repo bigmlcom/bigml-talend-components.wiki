@@ -11,3 +11,5 @@ You only need to click on the _**Sync columns**_ button and the component will r
 _**Save**_ the job and you are done!!! 
 
 Now you only need to run the job to see how it works!
+
+[Next -> Execute the job in Talend Open Studio](Execute the job in Talend Open Studio)
