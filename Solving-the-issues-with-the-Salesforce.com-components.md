@@ -1,7 +1,6 @@
-
 ![All components wired](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/5_wiring_components/3_allwired_crop.png)
 
-As you can see in the previous picture, the _**Lead**_ components have a little red icon at the right-top corner of the component. This is because they are not still well configured. 
+As you can see in the picture above, the _**Lead**_ components have a little red icon at the right-top corner of the component. This is because they are not still well configured. 
 
 You can configure a component by selecting it in the canvas and then selecting the _**Component**_ tab at the bottom of the screen. 
 
@@ -25,13 +24,13 @@ During the installation process some popup windows will open. The first screen w
 
 Save the changes you made on the _**Job leadScoring 1.0**_, and immediately close the file window of the job to refresh the dependencies you just fixed.
 
-Then open the job design again by double-clicking in the _**leadScoring 1.0**_ file at the _**Repository**_ window, inside the _**Job Designs**_ tree node. 
+Then open the job design again by double-clicking on the _**leadScoring 1.0**_ file in the _**Repository**_ window, inside the _**Job Designs**_ tree node. 
 
 If a window opens asking you to update some detected changes click the _**Cancel**_ button as you do not want to apply any change to the last _**Lead**_ component.
 
 ![Updates detection window](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/6_salesforce_issues/5_openagain.png)
 
-If you accurately executed all the previous steps, after you’ve saved the changes (Ctrl+S or Cmd+S in Mac), the new job design will appear without the error icon in the first and last _**Leads**_ components, as in the next picture:
+If you accurately executed all the previous steps, after you’ve saved the changes (Ctrl+S or Cmd+S in Mac), the new job design will appear without the error icon in the first and last _**Leads**_ components, as shown in the following picture:
 
 ![The job design without errors](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/6_salesforce_issues/6_openagain_noLead_errors_crop.png)
 
