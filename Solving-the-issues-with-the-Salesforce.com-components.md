@@ -34,3 +34,5 @@ If you accurately executed all the previous steps, after you’ve saved the chan
 
 ![The job design without errors](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/6_salesforce_issues/6_openagain_noLead_errors_crop.png)
 
+
+[Next -> Configure the _**tBigMLPredict_1**_ component](Configure the tBigMLPredict_1 component)
