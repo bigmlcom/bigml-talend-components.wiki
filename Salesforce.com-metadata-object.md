@@ -59,3 +59,6 @@ The Salesforce connection has been created and configured. Now we are going to e
 8. Now you can click the _**Finish**_ button. A dialog asking if you want to propagate the modifications to all the jobs will show up--you will only need to click the _**Yes**_ button and then the _**Ok**_ button
 
 The metadata information for the Lead objects in Salesforce has now been defined!
+
+
+[Next -> BigML.com metadata object](BigML.com metadata object)
