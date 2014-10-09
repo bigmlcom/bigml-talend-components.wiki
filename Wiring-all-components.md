@@ -22,3 +22,5 @@ The final picture must look like this:
 
 ![All components wired](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/5_wiring_components/3_allwired_crop.png)
 
+
+[Next -> Solving the issues with the _Salesforce.com_ components](Solving the issues with the Salesforce.com components)
