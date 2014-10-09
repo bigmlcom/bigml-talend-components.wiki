@@ -8,3 +8,4 @@ Before you start wiring the components, you need to inform the metadata schema t
 
     ![Schemla selection for the tBigMLPredict_1 component](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/4_bigmlpredict_setup/1_tbigmpredict_schema_selection_crop.png)
 
+[Next -> Wiring all components](Wiring all components)
