@@ -1,4 +1,4 @@
-Now we need to configure the last _**Lead**_ component of the flow diagram. This component will propagate the changes/updates of our Leads to _Salesforce.com_. 
+Now we need to configure the last _**Lead**_ component of the flow diagram. This component will propagate the changes/updates of our Leads to Salesforce. 
 
 **Be careful!** By default, this component is configured to execute _**Insert**_ statements, and you need to change the option to be _**Update**_ statements.
 
