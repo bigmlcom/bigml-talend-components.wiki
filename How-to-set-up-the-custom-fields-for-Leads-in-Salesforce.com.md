@@ -1,4 +1,4 @@
-To get started, visit the Salesforce.com homepage andclick on the _**Login**_ option that appears at the top right corner of the screen.
+To get started, visit the Salesforce.com homepage and click on the _**Login**_ option that appears at the top right corner of the screen.
 
 ![Salesforce Home Page](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/1_login_link.png)
 
@@ -12,11 +12,11 @@ Inside the _**Setup**_ page, you will find a big menu of options on the left han
 
 ![Fields link](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/4_fields_link.png)
 
-Within the group of options _**Build**_, you can click on the sub-options (branches) _**Customize**_ and _**Leads**_ of the tree. A set of new options will appear. Inside the _**Leads**_ section is where we will found the option we are looking for: _**Fields**_. 
+Within the _**Build**_ option, you can click on the sub-options (branches) _**Customize**_ and _**Leads**_ of the tree. A set of new options will appear. Inside the _**Leads**_ section is where we will found the option we are looking for: _**Fields**_. 
 
 The _**Fields**_ page will allow you to add custom fields to the Leads object.
 
-The screen is divided into two groups of fields. The first group is named _**Lead Standard Fields**_, which, as the name suggests, is the list of standard fields defined by _Salesforce.com_. The second group, _**Lead Custom Fields & Relationships**_, is where we will do our work.
+The screen is divided into two groups of fields. The first group is named _**Lead Standard Fields**_, which, as the name suggests, is the list of standard fields defined by Salesforce. The second group, _**Lead Custom Fields & Relationships**_, is where we will do our work.
 
 ![Custom fields section](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/5_customfields_box.png)
 
@@ -93,7 +93,7 @@ This is the table with all the data you need to know in order to create the new 
   </tr>
 </table>
 
-As you can see, there are two more fields that are missing: the _**Priority**_ and _**Priority Indicator**_ fields. These have been left out of the table because they are fields of type formula, and they need some extra explanation for you to define them correctly.
+As you can see, there are two more fields that are missing: the _**Priority**_ and _**Priority Indicator**_ fields. These have been left out of the table because they are formula fields which require some extra explanation for you to define them correctly.
 
 The _**Priority**_ field should hold a score between 0 and 5, based on the combinations from the values of the fields _**Is Potential Customer**_ and _**Prediction Confidence**_. Lower values will be better, meaning the Lead has a higher priority of become our customer.
 
@@ -149,7 +149,7 @@ The following table shows the rules (left side of the table) that we will use to
   </tr>
 </table>
 
-To set up these fields in _Salesforce.com_, we are going to use the Formula type, as  mentioned earlier.
+To set up these fields in Salesforce, we are going to use the Formula type, as mentioned earlier.
 
 For the _**Priority**_ field we need to take the following steps:
 
@@ -163,9 +163,9 @@ For the _**Priority**_ field we need to take the following steps:
 
 6. Finally, you will need to select the option _**Treat blank fields as blanks**_, in order to be sure that those leads without predictions are not going to be prioritized.
 
-The name of the fields in the formulas and the API will be something like _**Age__c**_. _Salesforce.com_ automatically adds the “_**__c**_” suffixes to the custom fields in order to differentiate them from the standard fields.
+The name of the fields in the formulas and the API will be something like _**Age__c**_. Salesforce automatically adds the “_**__c**_” suffixes to the custom fields in order to differentiate them from the standard fields.
 
-Before starting the creation of the _**Priority Indicator**_ field, you will need to upload the indicator images in the _**Documents**_ tab of the _Salesforce.com_ service. The _**Documents**_ tab is not visible by default, but can be found by clicking the plus (+) button at the end of the names of the main tabs (left side). 
+Before starting the creation of the _**Priority Indicator**_ field, you will need to upload the indicator images in the _**Documents**_ tab of the Salesforce service. The _**Documents**_ tab is not visible by default, but can be found by clicking the plus (+) button at the end of the names of the main tabs (left side). 
 
 You can download the indicator images used in this tutorial from this [link](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/lead_indicator_images.zip).
 
@@ -177,7 +177,7 @@ Then, when the _**Documents**_ section becomes visible, you can begin uploading 
 
 The picture above shows how the screen will look after all the images have been uploaded to the server.
 
-After clicking on the _**New**_ button, _Salesforce.com_ will ask for the image details, allowing you to upload the image to the server. The following picture shows how to upload the “_**Green High Indicator**_” image.
+After clicking on the _**New**_ button, Salesforce will ask for the image details, allowing you to upload the image to the server. The following picture shows how to upload the “_**Green High Indicator**_” image.
 
 ![Upload new document window](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/7c_documentimages.png)
 
@@ -204,4 +204,4 @@ To do so, you need to add the following columns in the new view: _**Is Potential
 
 ![Leads priority custom view](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/1_salesforce_custom_fields/9_theleads.png)
 
-You can test the formulas (priority value and indicator) changing the values of the _**Is Potential Customer**_ and _**Prediction confidence**_ fields. Remember to refresh the screen in order to get the new calculated values, because the user interface does not automatically reflect the calculations.
+You can test the formulas (priority value and indicator) by changing the values of the _**Is Potential Customer**_ and _**Prediction confidence**_ fields. Remember to refresh the screen in order to get the new calculated values, because the user interface does not automatically reflect the calculations.
