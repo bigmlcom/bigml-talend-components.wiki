@@ -20,3 +20,4 @@ Now you can click on the _**Ok**_ button of the windows to propagate the changes
 
 You can now _**Save**_ the job.
 
+[Next -> Configure the _Salesforce.com_ output component](Configure the Salesforce.com output component)
