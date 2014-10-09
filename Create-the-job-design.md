@@ -14,3 +14,5 @@ Now, the _Talend Open Studio_ workbench will show the new job design in the _**R
 
 ![The leadsScoring 0.1 job design window](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/2_create_the_job_design/2_job_window.png)
 
+
+[Next -> Dropping the required components into the canvas](Dropping the required components into the canvas)
