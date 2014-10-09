@@ -51,3 +51,6 @@ Hold the _**Ensemble Id**_ in a safe place as you are going to need it later as 
 My _**Ensemble Id**_ is: _**5420ac9c99fca47ac4001149**_ (as shown above)
 
 _**But be careful, your Ensemble ID will be different than mine!**_
+
+
+[Next -> Talend Open Studio Installation](Talend Open Studio Installation)
