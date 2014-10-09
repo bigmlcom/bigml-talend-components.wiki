@@ -28,3 +28,6 @@ You can manually perform this task as follows:
 4. Once the operation is finished, you will see the following tree structure at the _**Repository**_ window, inside the _**Generic schemas**_ node:
 
     ![myBigMLModelSchema schema structure](https://raw.githubusercontent.com/bigmlcom/bigml-talend-components/master/docs/wiki/tutorial_sf_pred_lead_scoring/4_job_deisgn/1_bigml_metadata/3_create_bigml_metadata_crop.png)
+
+
+[Come back -> Design the job in Talend Open Studio](Design the job in Talend Open Studio)
