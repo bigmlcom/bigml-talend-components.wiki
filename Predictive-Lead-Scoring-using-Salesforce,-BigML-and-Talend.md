@@ -1,4 +1,4 @@
-This is a step-by-step tutorial for people that do not have any knowledge of Salesforce, BigML, Talend or any other kind of ETL tools. If you are an experienced user, you will find a lot of instructions that could be too much deatil for you--feel free to  skip them to progress faster.
+This is a step-by-step tutorial for people that do not have any knowledge of Salesforce, BigML, Talend or any other kind of ETL tools. If you are an experienced user, you will find a lot of instructions that could be too much detail for you--feel free to  skip them to progress faster.
 
 It has never been easier to leverage Machine Learning, thanks to BigML, which can handle all of the technical and infrastructural complexity associated with machine learning so you can focus on solving your business problem.
 
