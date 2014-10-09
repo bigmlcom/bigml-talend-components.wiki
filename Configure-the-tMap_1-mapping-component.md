@@ -16,3 +16,4 @@ Now you can click on the _**Ok**_ button and accept to propagate the changes cli
 
 You can then _**Save**_ the job.
 
+[Next -> Configure the _**tMap_2**_ mapping component](Configure the tMap_2 mapping component)
