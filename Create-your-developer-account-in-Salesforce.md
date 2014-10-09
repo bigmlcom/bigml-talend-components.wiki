@@ -12,11 +12,11 @@ The confirmation email will contain an activation link that will bring you to th
 
 ![Salesforce credentials page](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/0_salesforce_account/3_credentials.png)
 
-Once the form is completed, click on the _**Save**_ button to complete your developer.
+Once the form is completed, click on the _**Save**_ button to complete your registration.
 
 ![Salesforce internal page](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/0_salesforce_account/4_firstpage_after_signup.png)
 
-Your next step is to activate the Salesforce API in order to allow remote calls to the service from the BigML components in Talend
+Your next step is to activate the Salesforce API in order to allow remote calls to the service from the BigML components in Talend.
 
 ## Activating the Salesforce.com API
 
@@ -28,10 +28,10 @@ Once in the _**My Settings**_ page, you will find the option _**Reset My Securit
 
 ![Reset My Security Token page](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/0_salesforce_account/6_resettoken.png)
 
-In this screen you only need to click on _**Reset Security Token**_ to generate a new security token that will be sent via e-mail. Keep this information in a safe place, because you need to generate a new security token if you lose this.
+In this screen you only need to click on _**Reset Security Token**_ to generate a new security token that will be sent via e-mail. Keep this information in a safe place as you will need to generate a new security token if you lose this.
 
-The next page will give information  on the token generation process along with instructions on how to use the Token in combination with your account password to log into the service through the API. 
+The next page will give information on the token generation process along with instructions on how to use the Token in combination with your account password to log into the service through the API. 
 
 ![Security Token notification](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/tutorial_sf_pred_lead_scoring/0_salesforce_account/7_generatedtokennotification.png)
 
-Et voilà! You are now ready to connect Salesforce.com remotely.
+Et voilà! You are now ready to remotely connect to Salesforce.com.
