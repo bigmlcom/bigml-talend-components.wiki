@@ -94,3 +94,6 @@ In this example we are using discrete fields for almost all the fields of our Le
 As you may know, one of the most complex and time consuming tasks when building predictive models is to prepare the data in the best way possible in order to obtain optimal results from the model. A good representation of the data and the best selection of features will determine how useful our model will be, and will impact the accuracy of its predictions.  
 
 Fortunately, the model we have defined here for our Leads does not require any kind of transformation, making the creation of our predictive models an easier task.
+
+
+[Next -> How to set up the custom fields for Leads in Salesforce.com](How to set up the custom fields for Leads in Salesforce.com)
