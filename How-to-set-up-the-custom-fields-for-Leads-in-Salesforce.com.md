@@ -191,7 +191,7 @@ Now you can set up the _**Priority Indicator**_ field with the correct images ba
 
 1. Go back to the _**Fields**_ screen of the Leads;
 2. Once there, click on the _**New**_ button in the _**Lead Custom Fields & Relationships**_ section;
-3. Select “Formula” and click _**Next**_.
+3. Select “Formula” and click _**Next**_. And select Number as the output type of this formula.
 4. Now you will seeing the _**Enter formula**_ step. Select the _**Advanced Formula**_ tab and paste the following code to change the image URL with those you created when you uploaded the indicator images:
 
     >CASE( Priority__c, 0, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbVv&oid=00Do0000000a9cT&lastMod=1412700313000", "Highest"), 1, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbWj&oid=00Do0000000a9cT&lastMod=1412700490000", "High"), 2, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbWy&oid=00Do0000000a9cT&lastMod=1412700297000", "Medium"), 3, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbX3&oid=00Do0000000a9cT&lastMod=1412700262000", "Low"), 4, IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbXN&oid=00Do0000000a9cT&lastMod=1412700279000", "Very Low"), IMAGE("https://c.na17.content.force.com/servlet/servlet.ImageServer?id=015o0000000BbXS&oid=00Do0000000a9cT&lastMod=1412700243000", "Lowest"))
