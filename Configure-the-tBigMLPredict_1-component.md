@@ -4,7 +4,7 @@ The following screen shows all the values we need to set for the _**tBigMLPredic
 
 Basically you need to do the following:
 
-* Key in your BigML credentials, your _**User**_ and _**API Key**_.
+* Key in your BigML credentials, your _**User**_ and _**API Key**_. _(Please, enter the api_key value without quotes, do not following the recommendation that Talend does in the "Enter a new password" dialog, when is suggesting to "Note: Follow the usual Java convention....")_
 * Clear the _**Identifier for the Model**_ field.
 * Key in the _**Identifier of the Ensemble**_ of the Ensemble you generated previously in this tutorial ([with BigML](Create the predictive models in BigML)) 
 * Check the _**Development mode?**_ field.
