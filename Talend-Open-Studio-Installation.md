@@ -8,3 +8,5 @@ Open the Talend installation folder and execute the file that corresponds to you
 ![License agreement window](https://github.com/bigmlcom/bigml-talend-components/blob/master/docs/wiki/install_talend/1_fiststart.png)
 
 You then need to accept the License agreement.
+
+[Next -> Install BigML Components in your Talend Open Studio installation](BigML-Talend-Components-installation)
