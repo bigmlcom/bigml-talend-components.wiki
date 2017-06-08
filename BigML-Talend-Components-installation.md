@@ -41,3 +41,4 @@ Once we have installed Talend Open Studio, it’s time to install the BigML comp
 
 You now have everything installed and configured and are ready to implement your integration jobs!
 
+[Next -> Design the job in Talend Open Studio](Design-the-job-in-Talend-Open-Studio)
