@@ -96,4 +96,4 @@ As you may know, one of the most complex and time consuming tasks when building 
 Fortunately, the model we have defined here for our Leads does not require any kind of transformation, making the creation of our predictive models an easier task.
 
 
-[Next -> How to set up the custom fields for Leads in Salesforce.com](How to set up the custom fields for Leads in Salesforce.com)
+[Next -> How to set up the custom fields for Leads in Salesforce.com](https://github.com/bigmlcom/bigml-talend-components/wiki/How-to-set-up-the-custom-fields-for-Leads-in-Salesforce.com)
