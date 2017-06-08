@@ -26,5 +26,5 @@ The metadata schemas are now ready. You can start modeling the integration job t
 5. [Solving the issues with the _Salesforce.com_ components](Solving-the-issues-with-the-Salesforce.com-components)
 6. [Configure the _**tMap_1**_ mapping component](Configure-the-tMap_1-mapping-component)
 7. [Configure the _**tBigMLPredict_1**_ component](Configure-the-tBigMLPredict_1-component)
-8. [Configure the _**tMap_2**_ mapping component](Configure the tMap_2 mapping component)
+8. [Configure the _**tMap_2**_ mapping component](Configure-the-tMap_2-mapping-component)
 9. [Configure the _Salesforce.com_ output component](Configure-the-Salesforce.com-output-component)
