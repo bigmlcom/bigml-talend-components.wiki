@@ -26,4 +26,4 @@ After you’ve activated your account you will receive another email informing y
 
 You’ll have now completed what may be the most difficult step on this part of the tutorial ☺.
 
-[Next -> Create the predictive models in BigML](Create the predictive models in BigML)
+[Next -> Create the predictive models in BigML](Create-the-predictive-models-in-BigML)
