@@ -6,12 +6,12 @@ This approach of integrating "Machine Learning" operations into your projects us
 
 Tutorial steps:
 
-1. [Create your developer account in Salesforce](Create your developer account in Salesforce)
-2. [Decide the custom fields of your Leads](Decide the custom fields of your Leads)
-3. [How to set up the custom fields for Leads in Salesforce.com](How to set up the custom fields for Leads in Salesforce.com)
-4. [Create your BigML account](Create your BigML account)
-5. [Create the predictive models in BigML](Create the predictive models in BigML)
-6. [Talend Open Studio Installation](Talend Open Studio Installation)
-7. [Install BigML Components in your Talend Open Studio installation](BigML Talend Components installation)
-8. [Design the job in Talend Open Studio](Design the job in Talend Open Studio)
-9. [Execute the job in Talend Open Studio](Execute the job in Talend Open Studio)
+1. [Create your developer account in Salesforce](Create-your-developer-account-in-Salesforce)
+2. [Decide the custom fields of your Leads](Decide-the-custom-fields-of-your-Leads)
+3. [How to set up the custom fields for Leads in Salesforce.com](How-to-set-up-the-custom-fields-for-Leads-in-Salesforce.com)
+4. [Create your BigML account](Create-your-BigML-account)
+5. [Create the predictive models in BigML](Create-the-predictive-models-in-BigML)
+6. [Talend Open Studio Installation](Talend-Open-Studio-Installation)
+7. [Install BigML Components in your Talend Open Studio installation](BigML-Talend-Components-installation)
+8. [Design the job in Talend Open Studio](Design-the-job-in-Talend-Open-Studio)
+9. [Execute the job in Talend Open Studio](Execute-the-job-in-Talend-Open-Studio)
