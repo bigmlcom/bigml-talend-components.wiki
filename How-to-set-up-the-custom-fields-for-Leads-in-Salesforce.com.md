@@ -206,4 +206,4 @@ To do so, you need to add the following columns in the new view: _**Is Potential
 
 You can test the formulas (priority value and indicator) by changing the values of the _**Is Potential Customer**_ and _**Prediction confidence**_ fields. Remember to refresh the screen in order to get the new calculated values, because the user interface does not automatically reflect the calculations.
 
-[Next -> Create your BigML account](Create your BigML account)
+[Next -> Create your BigML account](Create-your-BigML-account)
